@@ -8,7 +8,7 @@
 
 Este proyecto contiene una herramienta experimental diseñada para medir empíricamente el costo oculto de las abstracciones de software. El repositorio se divide en un módulo:
 
-    Monitor de Recursos (Performance): Un script en Python (monitor_clean.py) que genera gráficos en tiempo real sobre el consumo de RAM (RSS/VMS), uso de CPU e hilos de cualquier proceso en Linux.
+    Monitor de Recursos (Performance): Un script en Python (memory-visualizer.py) que genera gráficos en tiempo real sobre el consumo de RAM (RSS/VMS), uso de CPU e hilos de cualquier proceso en Linux.
 
 🚀 Características
 
@@ -30,13 +30,13 @@ pip3 install matplotlib psutil
 Para medir cualquier comando y generar un reporte gráfico:
 Bash
 
-# Sintaxis: python3 monitor_clean.py <comando_a_medir>
+# Sintaxis: python3 memory-visualizer.py <comando_a_medir>
 
 # Ejemplo midiendo Java (recuerda compilar primero con javac)
-python3 monitor_clean.py java TestJava
+python3 memory-visualizer.py java TestJava
 
 # Ejemplo midiendo un binario de C
-python3 monitor_clean.py ./test_c_memory
+python3 memory-visualizer.py ./test_c_memory
 
 El script generará automáticamente una imagen reporte_nombre.png con los gráficos de RAM, CPU e Hilos.
 
@@ -57,7 +57,7 @@ Autor: Lautaro Emalhao
 
 This project contains an experimental tool designed to empirically measure the hidden cost of software abstractions. The repository focuses on the following module:
 
-    Resource Monitor (Performance): A Python script (monitor_clean.py) that generates real-time graphs regarding RAM consumption (RSS/VMS), CPU usage, and thread count for any process in Linux.
+    Resource Monitor (Performance): A Python script (memory-visualizer.py) that generates real-time graphs regarding RAM consumption (RSS/VMS), CPU usage, and thread count for any process in Linux.
 
 🚀 Features
 
@@ -79,13 +79,13 @@ pip3 install matplotlib psutil
 To measure any command and generate a graphical report:
 Bash
 
-# Syntax: python3 monitor_clean.py <command_to_measure>
+# Syntax: python3 memory-visualizer.py <command_to_measure>
 
 # Example measuring Java (remember to compile with javac first)
-python3 monitor_clean.py java TestJava
+python3 memory-visualizer.py java TestJava
 
 # Example measuring a C binary
-python3 monitor_clean.py ./test_c_memory
+python3 memory-visualizer.py ./test_c_memory
 
 The script will automatically generate an image named reporte_name.png containing the RAM, CPU, and Threads graphs.
 📄 License
